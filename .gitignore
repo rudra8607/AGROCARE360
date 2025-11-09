@@ -1,0 +1,48 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+frontend/myapp/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+backend/venv/
+*.egg-info/
+.eggs/
+*.egg
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build files
+frontend/myapp/build/
+dist/
+*.pyc
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# Misc
+*.bak
+*.tmp
